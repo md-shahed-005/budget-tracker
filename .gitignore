@@ -1,0 +1,12 @@
+node_modules/
+.vercel/
+*.csv
+.next/
+.data/
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+*.log
+.test-data*/
+.test-data-*.png

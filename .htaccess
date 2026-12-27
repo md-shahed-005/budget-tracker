@@ -1,0 +1,2 @@
+# Serve through Next.js only. Block direct Apache access under Laragon.
+Require all denied
